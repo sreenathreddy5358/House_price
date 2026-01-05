@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Predictor</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #9face6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .form-container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+            width: 400px;
+            text-align: center;
+        }
+        h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        input, select {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            outline: none;
+        }
+        input[type=submit] {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        input[type=submit]:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>🏡 House Price Predictor</h2>
+        <form action="/predict" method="post">
+            <select name="city" required>
+                <option value="">Select City</option>
+                <option>Hyderabad</option>
+                <option>Bangalore</option>
+                <option>Chennai</option>
+                <option>Delhi</option>
+            </select>
+            <input type="text" name="town" placeholder="Enter Town" required>
+            <input type="text" name="area" placeholder="Enter Area" required>
+            <input type="number" name="sqft" placeholder="Enter Square Feet" required>
+            <input type="number" name="bedrooms" placeholder="Enter No. of Bedrooms" required>
+            <input type="submit" value="Predict Price">
+        </form>
+    </div>
+</body>
+</html>
